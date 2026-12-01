@@ -1,0 +1,8 @@
+{
+  "name": "quiz-battle-online",
+  "version": "2.0.0",
+  "description": "Persian real-time multiplayer quiz for 3-4 players",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"}
+}
